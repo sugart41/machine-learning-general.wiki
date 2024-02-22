@@ -6,3 +6,5 @@
     - AWSドキュメント: https://aws.amazon.com/jp/compare/the-difference-between-public-cloud-and-private-cloud/
     - 概要説明サイト: https://www.openupitengineer.co.jp/column/awsengineer/1429
     - Youtube: https://www.youtube.com/watch?v=dmTzY3zpoi0&list=PL2nCE2iR-lpm7XFAJR0ngD1rkheHgX_0b&index=6
+- クラウドコンピューティング 6つの長所
+    - [リンク]https://docs.aws.amazon.com/ja_jp/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html
