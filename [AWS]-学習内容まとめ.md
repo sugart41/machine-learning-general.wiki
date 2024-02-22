@@ -7,4 +7,4 @@
     - 概要説明サイト: [リンク](https://www.openupitengineer.co.jp/column/awsengineer/1429)
     - Youtube: [リンク](https://www.youtube.com/watch?v=dmTzY3zpoi0&list=PL2nCE2iR-lpm7XFAJR0ngD1rkheHgX_0b&index=6)
 - クラウドコンピューティング 6つの長所: [リンク](https://docs.aws.amazon.com/ja_jp/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
-- Well-Architected-Framework: [リンク](https://dev.classmethod.jp/articles/aws-well-architected-guide/)
+- Well-Architected-Framework: [リンク1](https://dev.classmethod.jp/articles/aws-well-architected-guide/),  [リンク2](https://qiita.com/Nikk0r0/items/482d0d6d0919f88ebd8f)
