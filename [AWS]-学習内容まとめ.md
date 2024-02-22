@@ -3,5 +3,6 @@
     - AWS側: ハード(コンピューティング/ストレージ/データベース/ネットワーク), ソフトウェア
     - ユーザ側: 暗号化(クライアント側データ/サーバ側データ/ネットワークトラフィック), OS/ネットワーク/ファイアウォール構成, プラットフォーム/アプリ/IDアクセス管理/顧客データ
 - パブリックサービス/プライベートサービス
-    - https://aws.amazon.com/jp/compare/the-difference-between-public-cloud-and-private-cloud/
-    - https://www.openupitengineer.co.jp/column/awsengineer/1429
+    - AWSドキュメント: https://aws.amazon.com/jp/compare/the-difference-between-public-cloud-and-private-cloud/
+    - 概要説明サイト: https://www.openupitengineer.co.jp/column/awsengineer/1429
+    - Youtube: https://www.youtube.com/watch?v=dmTzY3zpoi0&list=PL2nCE2iR-lpm7XFAJR0ngD1rkheHgX_0b&index=6
