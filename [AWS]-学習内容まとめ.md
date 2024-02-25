@@ -12,5 +12,5 @@
 - ★ Well-Architected-Framework: [リンク1](https://dev.classmethod.jp/articles/aws-well-architected-guide/),  [リンク2](https://qiita.com/Nikk0r0/items/482d0d6d0919f88ebd8f)
 - 3層アーキテクチャ: [リンク](https://www.ibm.com/jp-ja/topics/three-tier-architecture)
 - ★ バックアップ戦略: [リンク](https://aws.amazon.com/jp/blogs/news/top-10-security-best-practices-for-securing-backups-in-aws/)
-- タグ戦略: [リンク1](https://docs.aws.amazon.com/ja_jp/tag-editor/latest/userguide/tagging.html), [リンク2](https://qiita.com/zumax/items/6fcecf3b6d996e4fbc0f), [リンク3](https://blog.serverworks.co.jp/aws-tags)
+- タグ戦略: [リンク1](https://qiita.com/zumax/items/6fcecf3b6d996e4fbc0f), [リンク2](https://dev.classmethod.jp/articles/aws-tagging-basic/)
 
