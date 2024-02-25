@@ -11,4 +11,5 @@
 - クラウドコンピューティング 6つの長所: [リンク](https://docs.aws.amazon.com/ja_jp/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
 - ★ Well-Architected-Framework: [リンク1](https://dev.classmethod.jp/articles/aws-well-architected-guide/),  [リンク2](https://qiita.com/Nikk0r0/items/482d0d6d0919f88ebd8f)
 - 3層アーキテクチャ: [リンク](https://www.ibm.com/jp-ja/topics/three-tier-architecture)
+- ★ バックアップ戦略: [リンク](https://aws.amazon.com/jp/blogs/news/top-10-security-best-practices-for-securing-backups-in-aws/)
 
