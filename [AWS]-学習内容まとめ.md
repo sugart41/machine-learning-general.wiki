@@ -13,4 +13,4 @@
 - 3層アーキテクチャ: [リンク](https://www.ibm.com/jp-ja/topics/three-tier-architecture)
 - ★ バックアップ戦略: [リンク](https://aws.amazon.com/jp/blogs/news/top-10-security-best-practices-for-securing-backups-in-aws/)
 - タグ戦略: [リンク1](https://qiita.com/zumax/items/6fcecf3b6d996e4fbc0f), [リンク2](https://dev.classmethod.jp/articles/aws-tagging-basic/)
-- AWS Cost Explorer: [リンク1](https://docs.aws.amazon.com/ja_jp/cost-management/latest/userguide/ce-what-is.html), [リンク2](https://tenshoku-careerchange.jp/column/3638/)
+- AWS Cost Explorer: [リンク1](https://docs.aws.amazon.com/ja_jp/cost-management/latest/userguide/ce-what-is.html), [リンク2](https://tenshoku-careerchange.jp/column/3638/), [スライド1](https://pages.awscloud.com/rs/112-TZM-766/images/20200129_BlackBelt_CostExplorer.pdf)
