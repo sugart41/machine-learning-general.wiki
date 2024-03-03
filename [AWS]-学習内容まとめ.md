@@ -15,3 +15,7 @@
 - タグ戦略: [リンク1](https://qiita.com/zumax/items/6fcecf3b6d996e4fbc0f), [リンク2](https://dev.classmethod.jp/articles/aws-tagging-basic/)
 - AWS Cost Explorer: [リンク1](https://docs.aws.amazon.com/ja_jp/cost-management/latest/userguide/ce-what-is.html), [リンク2](https://tenshoku-careerchange.jp/column/3638/), [スライド1](https://pages.awscloud.com/rs/112-TZM-766/images/20200129_BlackBelt_CostExplorer.pdf)
 - 請求アラート: [リンク1](https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html), [リンク2](https://zenn.dev/mn87/articles/ec5a57228c491c), [リンク3](https://note.alhinc.jp/n/ncb72772312e8)
+
+# 2. ネットワーク / コンテンツ配信
+## 2.1 VPC
+
