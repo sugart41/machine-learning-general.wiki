@@ -1,5 +1,6 @@
 # 0. AWS学習ロードマップ
-- https://qiita.com/KurokawaKouhei/items/3836802fc3a0286f668f
+- AWS学習ロードマップ: [リンク](https://qiita.com/KurokawaKouhei/items/3836802fc3a0286f668f)
+- AWSサービス別資料集: [リンク](https://aws.amazon.com/jp/events/aws-event-resource/archive/?cards.sort-by=item.additionalFields.SortDate&cards.sort-order=desc&awsf.tech-category=tech-category%23compute&awsm.page-cards=1)
 # 1. 基礎
 - AWS責任共有モデル： [リンク](https://aws.amazon.com/jp/compliance/shared-responsibility-model/)
     - AWS側: ハード(コンピューティング/ストレージ/データベース/ネットワーク), ソフトウェア
