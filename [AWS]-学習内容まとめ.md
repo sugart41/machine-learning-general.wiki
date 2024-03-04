@@ -27,3 +27,4 @@
     - セキュリティグループ: EC2インスタンスなどサービスに対して設定する。通信して良い相手か確認する。(許可設定が可能)
     - ネットワークACL: サブネットに対して付与する。通信して良い相手か確認する。(拒否設定/許可設定共に可能)
 - ルートテーブル: [概要リンク1](https://en-junior.com/routetable/), [概要リンク2](https://and-engineer.com/articles/YNAgFhMAAPVEJWdD), [ドキュメント](https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/VPC_Route_Tables.html)
+- インターネットゲートウェイ: [リンク](https://ops.jig-saw.com/tech-cate/aws_gateway)
