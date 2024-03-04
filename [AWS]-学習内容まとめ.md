@@ -20,4 +20,8 @@
 # 2. ネットワーク / コンテンツ配信
 ## 2.1 VPC
 - VPC基本: [リンク](https://en-junior.com/vpc/#index_id2)
+    - VPC: AWSで作業するための自分専用の土地 (同一VPC内は通信可能, VPCはリージョンサービス)
+    - サブネット: VPCを更に細かい区画に分類(サブネットはAZサービス)
+    - インターネットゲートウェイ: (パブリック)サブネットとインターネットを通信するための門
+    - NATゲートウェイ: (プライベート)サブネットからインターネットへ通信ができるようにするために、(パブリック)サブネットに設置する門。プライベートサブネットから要求した通信の返信のみしか外からは受け付けないためセキュリティ的に安全度が高い。
 - ルートテーブル: [概要リンク1](https://en-junior.com/routetable/), [概要リンク2](https://and-engineer.com/articles/YNAgFhMAAPVEJWdD), [ドキュメント](https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/VPC_Route_Tables.html)
