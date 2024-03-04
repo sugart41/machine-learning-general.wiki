@@ -19,4 +19,5 @@
 
 # 2. ネットワーク / コンテンツ配信
 ## 2.1 VPC
+- VPC基本: [リンク](https://en-junior.com/vpc/#index_id2)
 - ルートテーブル: [概要リンク1](https://en-junior.com/routetable/), [概要リンク2](https://and-engineer.com/articles/YNAgFhMAAPVEJWdD), [ドキュメント](https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/VPC_Route_Tables.html)
