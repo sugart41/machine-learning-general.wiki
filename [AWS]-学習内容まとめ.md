@@ -30,4 +30,4 @@
 - インターネットゲートウェイ/NATゲートウェイ: [リンク](https://ops.jig-saw.com/tech-cate/aws_gateway)
     - NATゲートウェイ/冗長性→複数のアベイラビリティゾーンにリソースがある場合は、アベイラビリティゾーンごとにNATゲートウェイを作成する方が冗長性あり。1つのAZが倒れても平気なように。
     - NATゲートウェイ/ElasticIP: NATゲートウェイ作成時に割り当てたElasticIPがあり、それでIPアドレスを識別する。
-- セキュリティグループ: [リンク](https://en-junior.com/security-group/)
+- ★セキュリティグループ: [リンク](https://en-junior.com/security-group/)
