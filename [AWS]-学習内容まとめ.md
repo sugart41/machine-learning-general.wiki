@@ -31,3 +31,4 @@
     - NATゲートウェイ/冗長性→複数のアベイラビリティゾーンにリソースがある場合は、アベイラビリティゾーンごとにNATゲートウェイを作成する方が冗長性あり。1つのAZが倒れても平気なように。
     - NATゲートウェイ/ElasticIP: NATゲートウェイ作成時に割り当てたElasticIPがあり、それでIPアドレスを識別する。
 - ★セキュリティグループ/ネットワークACL: [リンク](https://en-junior.com/security-group/)
+- VPCピアリング: [リンク](https://dev.classmethod.jp/articles/handson-vpc-peering/), [ハンズオン](https://dev.classmethod.jp/articles/try-vpc-peering/)
