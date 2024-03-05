@@ -32,3 +32,6 @@
     - NATゲートウェイ/ElasticIP: NATゲートウェイ作成時に割り当てたElasticIPがあり、それでIPアドレスを識別する。
 - ★セキュリティグループ/ネットワークACL: [リンク](https://en-junior.com/security-group/)
 - VPCピアリング: [リンク](https://dev.classmethod.jp/articles/handson-vpc-peering/), [ハンズオン](https://dev.classmethod.jp/articles/try-vpc-peering/)
+- ★AWS ENI: [リンク](https://tenshoku-careerchange.jp/column/548/)
+- VPCエンドポイント: [リンク1](https://dev.classmethod.jp/articles/aws-vpcendpoint-privatelink-beginner/), [リンク2](https://qiita.com/miyuki_samitani/items/9d9f7a0c417cb75a6c85), [リンク3](https://qiita.com/charita/items/fe94680133419a03aade)
+- VPCフローログ: [リンク1](https://www.sunnycloud.jp/column/20221115-01/), [リンク2](https://dev.classmethod.jp/articles/try-vpc-flow-logs/)
