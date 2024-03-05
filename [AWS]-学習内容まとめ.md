@@ -36,5 +36,5 @@
 - VPCエンドポイント: [リンク1](https://dev.classmethod.jp/articles/aws-vpcendpoint-privatelink-beginner/), [リンク2](https://qiita.com/miyuki_samitani/items/9d9f7a0c417cb75a6c85), [リンク3](https://qiita.com/charita/items/fe94680133419a03aade)
 - VPCフローログ: [リンク1](https://www.sunnycloud.jp/column/20221115-01/), [リンク2](https://dev.classmethod.jp/articles/try-vpc-flow-logs/)
 
-## 2.2 ELB
+## 2.1 VPC
 - ALB
