@@ -37,4 +37,12 @@
 - VPCフローログ: [リンク1](https://www.sunnycloud.jp/column/20221115-01/), [リンク2](https://dev.classmethod.jp/articles/try-vpc-flow-logs/)
 
 ## 2.2 ELB
-- ALB
+- ELB(ALB/NLB): [リンク1](https://www.sunnycloud.jp/column/20221109-01/), [リンク2](https://www.stylez.co.jp/aws_columns/explain_aws_services_that_are_difficult_to_differentiate/what_is_the_difference_between_alb_and_elb/)
+- ターゲットグループ/リスナー: [リンク](https://zenn.dev/taiki_asakawa/books/dfc00287d5b8c7/viewer/a9d77b)
+    - ターゲットグループ: ロードバランシングする対象群のことを指す。ターゲットに対してどのようにリクエストを振り分けるかというルーティンのアルゴリズムなどが設定可能。
+    - リスナー: ELBで受信するプロトコルやポート、ELBからインスタンスに連携するプロトコルやポートを設定可能。
+- ★ パスベースルーティング: [リンク](https://www.akahige-life.com/alb-path-based-routing/)
+    - 指定されたパスへ送る機能?
+- スティッキーセッション: [リンク](https://qiita.com/miyuki_samitani/items/6622d0a77723f9cac53b)
+- HTTPSリダイレクト: [リンク](https://techblog.cartaholdings.co.jp/entry/archives/8244)
+    - リダイレクト: ウェブサイトの移設などでドメイン変更をする際に、旧ドメインから新ドメインにリダイレクトすることがある。それをELBで実現する機能。
